@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>SHUBH WORLD</title>
+  <link rel="stylesheet" href="style.css" />
+  <script type="importmap">
+    {"imports":{"three":"https://unpkg.com/three@0.160.1/build/three.module.js"}}
+  </script>
+</head>
+<body>
+  <canvas id="world"></canvas>
+  <div id="hud">
+    <div class="brand">SHUBH <span>WORLD</span><small>ORIGINAL OPEN-WORLD SANDBOX</small></div>
+    <div class="stat"><b>$<span id="money">250,000</span></b><span id="wanted">☆ ☆ ☆ ☆ ☆</span></div>
+    <div id="mission">Explore your city. Find the gold beacon to start a street race.</div>
+    <div id="hint">WASD / arrows: move · E: enter/exit · F: phone · Space: action · Drag: camera</div>
+    <div id="speed">ON FOOT</div>
+  </div>
+  <aside id="phone" aria-label="vehicle summon phone">
+    <header><strong>SHUBH OS</strong><button id="close-phone">×</button></header>
+    <p>Garage delivery</p>
+    <button data-car="sport">Summon sport coupe</button>
+    <button data-car="suv">Summon SUV</button>
+    <button data-car="super">Summon supercar</button>
+    <small>Vehicles arrive beside your mansion garage.</small>
+  </aside>
+  <div id="message"></div>
+  <div id="touch">
+    <div class="pad"><button data-key="KeyW">▲</button><button data-key="KeyA">◀</button><button data-key="KeyS">▼</button><button data-key="KeyD">▶</button></div>
+    <div class="actions"><button data-key="KeyE">ENTER</button><button data-key="KeyF">PHONE</button><button data-key="Space">ACTION</button></div>
+  </div>
+  <script type="module" src="game.js"></script>
+</body>
+</html>

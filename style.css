@@ -1,0 +1,11 @@
+:root { color-scheme: dark; font-family: Inter, system-ui, sans-serif; }
+* { box-sizing: border-box; } body { margin: 0; overflow: hidden; background: #94bfe4; }
+#world { width: 100vw; height: 100vh; display: block; } #hud { position: fixed; inset: 0; pointer-events: none; padding: 18px; }
+.brand { font-weight: 900; font-style: italic; font-size: clamp(20px,3vw,34px); letter-spacing: -1px; text-shadow: 2px 2px #152334; }
+.brand span { color: #f8bf36; }.brand small { display:block; font-style:normal; font-size:9px; letter-spacing:2px; }
+.stat { position: absolute; top: 18px; right: 18px; text-align:right; display:grid; gap:7px; }.stat b{font-size:22px;color:#83f7af;text-shadow:1px 1px #122;}.stat #wanted{color:#ffd352;letter-spacing:2px;}
+#mission,#hint,#speed,#message { position: absolute; left:50%; transform:translateX(-50%); background:#101a25d9; border:1px solid #ffffff28; border-radius:8px; padding:9px 13px; text-align:center; }
+#mission{top:86px;color:#fbd05d;font-weight:700} #hint{bottom:20px;font-size:12px;color:#d3e6f6} #speed { bottom:58px; font-weight:800; letter-spacing:1px; } #message { bottom:105px; display:none; color:white; }
+#phone { position:fixed; right:18px; top:78px; width:235px; padding:14px; border:1px solid #7796ae; background:#07111ded; border-radius:15px; box-shadow:0 14px 50px #0008; display:none; }
+#phone.show{display:block} #phone header{display:flex;justify-content:space-between;border-bottom:1px solid #ffffff1f;padding-bottom:8px;color:#f5c451} #phone button{width:100%;margin:6px 0;padding:11px;border:0;border-radius:7px;background:#1d3d5c;color:white;font-weight:700;cursor:pointer} #phone header button{width:auto;margin:0;background:none;padding:0;font-size:22px} #phone small{color:#9fb3c6}
+#touch{display:none;position:fixed;inset:auto 10px 10px;justify-content:space-between;align-items:end;pointer-events:none}.pad{display:grid;grid-template-columns:repeat(3,48px);gap:4px}.pad button:first-child{grid-column:2}.pad button{height:45px}.actions{display:grid;gap:5px}.actions button{width:80px;height:38px}#touch button{pointer-events:auto;background:#10283bd9;border:1px solid #8eb2ca88;border-radius:9px;color:white;font-weight:800;touch-action:none}@media(max-width:760px){#touch{display:flex}#hint{display:none}#mission{top:75px;font-size:12px}#phone{right:10px;top:70px}}

@@ -1,0 +1,11 @@
+{
+  "name": "shubh-world",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx serve . -l 4173",
+    "check": "node --check game.js",
+    "build": "node --check game.js"
+  }
+}
