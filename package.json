@@ -6,6 +6,6 @@
   "scripts": {
     "dev": "npx serve . -l 4173",
     "check": "node --check game.js",
-    "build": "node --check game.js"
+    "build": "node --check game.js && node build.mjs"
   }
 }
